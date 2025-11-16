@@ -1,0 +1,114 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+
+}
+
+
+.hero-btns :first-child {
+    background-color: #25A4AD;
+    padding: 10px 25px 10px 25px;
+    color: white;
+    border: none;
+    font-size: 18px;
+    box-shadow: 0px 20px 40px 0px rgb(161, 159, 159);
+}
+
+
+.hero-btns :nth-child(2) {
+    padding: 10px 25px 10px 25px;
+    border: 1px solid #25A4AD;
+    background: none;
+    font-size: 18px;
+    color: #25A4AD;
+    margin-left: 10px;
+
+}
+
+.hero {
+    width: 100%;
+    background-image: url("/assets/Group 1328.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-clip: border-box;
+
+}
+
+
+
+
+.banner {
+    background-image: url(/assets/hero-img.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    height: 110vh;
+}
+
+.banner img {
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+
+.hero-btns :nth-child(2):hover {
+    transform: scale(1.1);
+    transition: 1s;
+    background-color: #25A4AD;
+    color: white;
+}
+
+.banner-2 {
+    background-color: #F8F8F8;
+
+
+}
+
+.banner-btn {
+    padding: 10px 37px 10px 37px;
+    border: 1px solid #25A4AD;
+    color: #25A4AD;
+}
+
+.banner-4 h2 {
+    font-size: 60px;
+    font-weight: 100;
+    margin-bottom: 30px;
+}
+
+.cards :first-child {
+    background-color: #25A4AD;
+
+}
+
+
+.banner-4 {
+    background-color: #F8F8F8;
+}
+
+.rightside {
+    background-image: url(/assets/Rectangle\ 40.png);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+
+.banner-4-btn {
+    text-align: center;
+    margin-top: 80px;
+}
+
+.navbar ul li:hover {
+    border-bottom: 3px solid black;
+}
+
+

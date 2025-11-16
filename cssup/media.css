@@ -1,0 +1,45 @@
+@media only screen and (min-width:200px) and (max-width:557px) {
+    .banner {
+        height: 80vh;
+    }
+
+    .hero h1 {
+        font-size: 54px;
+        margin-top: 10px;
+    }
+
+
+    .hero h2 {
+        font-size: 54px;
+    }
+
+
+    .hero p {
+        font-size: 11px;
+    }
+
+
+    .hero-btns {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+
+    .hero-btns :first-child {
+        padding: 6px 15px 6px 15px;
+        font-size: 13px;
+    }
+
+
+    .hero-btns :nth-child(2) {
+        padding: 6px 15px 6px 15px;
+        font-size: 13px;
+    }
+
+
+    .banner-btn {
+        padding: 6px 15px 6px 15px;
+    }
+
+}
