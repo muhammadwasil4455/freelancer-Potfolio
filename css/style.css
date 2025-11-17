@@ -17,6 +17,9 @@ html, body {
     overflow-x: clip;
 }
 
+.animate{
+    min-height: 60px;
+}
 
 .hero-btns :first-child {
     background-color: #25A4AD;
