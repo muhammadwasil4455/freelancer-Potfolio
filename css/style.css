@@ -8,6 +8,15 @@ body {
 
 }
 
+.navbar{
+    width: 100%;
+}
+
+
+html, body {
+    overflow-x: clip;
+}
+
 
 .hero-btns :first-child {
     background-color: #25A4AD;
@@ -31,7 +40,7 @@ body {
 
 .hero {
     width: 100%;
-    background-image: url("/assets/Group 1328.png");
+    background-image: url("../assets/Group 1328.png");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -43,7 +52,7 @@ body {
 
 
 .banner {
-    background-image: url(/assets/hero-img.png);
+    background-image: url("../assets/hero-img.png");
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;
@@ -95,7 +104,7 @@ body {
 }
 
 .rightside {
-    background-image: url(/assets/Rectangle\ 40.png);
+    background-image: url("../assets/Rectangle\ 40.png");
     background-repeat: no-repeat;
     background-position: center;
 }
@@ -110,5 +119,3 @@ body {
 .navbar ul li:hover {
     border-bottom: 3px solid black;
 }
-
-
